@@ -25,6 +25,7 @@ Flutter AI Skills is a comprehensive skill pack providing **45 skills**, **15 co
 |----------|--------|
 | **TDD** | `tdd-workflow`, `unit-testing`, `widget-testing`, `bloc-testing` |
 | **Architecture** | `clean-architecture`, `bloc-architecture`, `repository-pattern` |
+| **Generation** | `screen` |
 | **Reference** | `dart-3-features`, `material-3`, `gorouter-guide` |
 | **Diagnostic** | `build-errors`, `layout-overflow`, `performance-profiler` |
 
